@@ -1,7 +1,7 @@
 {
-  "name": "夜猫 · 午夜便利店",
-  "short_name": "夜猫",
-  "description": "Nightcat, a self-hosted chat and story companion.",
+  "name": "GoldenCat · 午夜便利店",
+  "short_name": "GoldenCat",
+  "description": "GoldenCat, a self-hosted entertainment and story companion.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

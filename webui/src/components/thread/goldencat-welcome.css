@@ -1,0 +1,35 @@
+.goldencat-welcome {
+  --goldencat-tone: #8b491a;
+  --goldencat-surface: 255 245 228;
+  position: relative;
+  z-index: 1;
+  width: min(29rem, calc(100% - 1.75rem));
+  margin-inline: auto;
+  padding: clamp(1rem, 3vw, 1.7rem) clamp(.6rem, 3vw, 1.55rem);
+  border: 1px solid color-mix(in srgb, var(--goldencat-tone) 28%, transparent);
+  border-radius: 1.5rem;
+  text-align: center;
+  background: radial-gradient(ellipse at 50% 0%, rgb(var(--goldencat-surface) / .96), hsl(var(--background) / .88) 72%);
+  box-shadow: 0 .75rem 2.75rem rgb(103 63 49 / .09);
+}
+.dark .goldencat-welcome {
+  --goldencat-tone: #ffd388;
+  --goldencat-surface: 52 36 58;
+  box-shadow: 0 .75rem 2.75rem rgb(0 0 0 / .24);
+}
+.goldencat-welcome__mark { margin: 0 auto .7rem; border-radius: 1rem; }
+.goldencat-welcome__eyebrow { color: var(--goldencat-tone); font-size: .63rem; letter-spacing: .22em; font-weight: 700; }
+.goldencat-welcome__name { color: hsl(var(--foreground)); font: 700 clamp(2rem, 6vw, 3rem)/1.05 Georgia, serif; margin: .2em 0; }
+.goldencat-welcome__tagline { color: hsl(var(--muted-foreground)); font-size: .85rem; }
+.goldencat-welcome__starters { display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem; margin: 1rem auto 0; }
+.goldencat-welcome__starters button {
+  cursor: pointer;
+  padding: .36rem .67rem;
+  border: 1px solid color-mix(in srgb, var(--goldencat-tone) 28%, transparent);
+  border-radius: 999px;
+  color: hsl(var(--foreground));
+  background: rgb(var(--goldencat-surface) / .72);
+  font-size: .76rem;
+}
+.goldencat-welcome__starters button span { color: var(--goldencat-tone); }
+.goldencat-welcome__starters button:hover { border-color: var(--goldencat-tone); }

@@ -1,6 +1,6 @@
-# 夜猫 · 午夜便利店
+# GoldenCat · 午夜便利店
 
-夜猫是一个可以自托管的中文聊天和互动短剧 Agent。基于 [HKUDS/nanobot](https://github.com/HKUDS/nanobot)，保留对话、WebUI 和模型设置能力。试试：「开一局，背景是凌晨三点的便利店」。
+GoldenCat是一个可以自托管的中文聊天和互动短剧 Agent。基于 [HKUDS/nanobot](https://github.com/HKUDS/nanobot)，保留对话、WebUI 和模型设置能力。试试：「开一局，背景是凌晨三点的便利店」。
 
 ## 用 Docker Compose 启动
 
@@ -16,7 +16,7 @@ docker compose up -d --build
 2. 打开 [http://127.0.0.1:8765/](http://127.0.0.1:8765/)，登录后在 **Settings → Models** 配置你自己的模型提供商、模型和 API Key。使用云模型不需要 GPU。
 3. 新建对话，输入「开一局」。
 
-默认只监听宿主机的回环地址，不直接对公网发布管理页。部署在远程服务器时，用 SSH 隧道访问。配置和记录保存在夜猫专用 Docker 卷中；停止服务用 `docker compose down`（不要加 `-v`，加了会删除卷）。安装时不需要使用作者的密钥，也不要把自己的密钥或配置提交到 GitHub。
+默认只监听宿主机的回环地址，不直接对公网发布管理页。部署在远程服务器时，用 SSH 隧道访问。配置和记录保存在GoldenCat专用 Docker 卷中；停止服务用 `docker compose down`（不要加 `-v`，加了会删除卷）。安装时不需要使用作者的密钥，也不要把自己的密钥或配置提交到 GitHub。
 
 ## 不使用 Docker
 
@@ -30,6 +30,8 @@ nanobot --home ~/.nightcat webui
 ```
 
 使用独立的 `~/.nightcat`，避免改动你已有的 nanobot 实例。这个首版只面向自行部署和自管的用户；原 WebUI 仍然是管理界面，不是可公开的访客聊天站。
+
+首页的三个开场按钮只填入输入框，不会直接发送。升级后如要给已有实例换人设，可手动更新工作区的 `SOUL.md`。仓库地址、实例目录和数据卷沿用旧版。
 
 ## 改什么
 

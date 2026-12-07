@@ -57,7 +57,11 @@ export async function loadLocaleResources(
 
   const pending = Promise.all([loader(), channelLocaleResources(locale)])
     .then(([common, channels]) => {
-      const resource: LocaleResource = { common: common.default, ...channels };
+      const base = common.default;
+      const resource: LocaleResource = {
+        common: { ...base, app: { ...base.app, documentTitle: { ...base.app.documentTitle, base: "GoldenCat" } } },
+        ...channels,
+      };
       resources[locale] = resource;
       if (i18n.isInitialized) {
         for (const [namespace, messages] of Object.entries(resource)) {

@@ -21,7 +21,7 @@ export function AboutSettingsLayout({ versionCheck, links, starLink }: {
   return <div className="flex flex-col gap-5">
     <div className="flex flex-col items-center gap-2.5 pb-2 pt-2 text-center">
       <img src="/brand/nanobot_mark.svg" alt="" className="h-12 w-12 select-none" draggable={false} />
-      <h1><img src="/brand/nanobot_wordmark.svg" alt="nanobot" width={800} height={164} className="h-auto w-32 select-none dark:brightness-150" draggable={false} /></h1>
+      <h1><img src="/brand/nanobot_wordmark.svg" alt="GoldenCat" width={800} height={164} className="h-auto w-32 select-none dark:brightness-150" draggable={false} /></h1>
     </div>
     {versionCheck}
     {links}

@@ -148,7 +148,7 @@
   }
 }
 
-/* Nightcat accent: readable warm tones without replacing the neutral surfaces. */
+/* GoldenCat accent: readable warm tones without replacing the neutral surfaces. */
 @layer base {
   :root { --ring: 32 78% 36%; }
   .dark { --ring: 38 94% 63%; }
