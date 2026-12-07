@@ -147,3 +147,9 @@
     --scrollbar-thumb-hover: hsl(var(--muted-foreground) / 0.44);
   }
 }
+
+/* Nightcat accent: readable warm tones without replacing the neutral surfaces. */
+@layer base {
+  :root { --ring: 32 78% 36%; }
+  .dark { --ring: 38 94% 63%; }
+}

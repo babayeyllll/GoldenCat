@@ -380,7 +380,7 @@
       "completed": "Redémarrage terminé en {{seconds}} s."
     },
     "documentTitle": {
-      "base": "nanobot",
+      "base": "Nightcat",
       "chat": "{{title}}"
     },
     "meta": {

@@ -4120,7 +4120,7 @@ describe("App layout", () => {
       await waitFor(() => expect(connectSpy).toHaveBeenCalled());
       const topBar = getTopBar();
       fireEvent.click(within(topBar).getByTestId("topbar-new-chat-button"));
-      await waitFor(() => expect(document.title).toBe("nanobot"));
+      await waitFor(() => expect(document.title).toBe("Nightcat"));
 
       await clickTopBarMenuItem(/^Settings/, topBar);
       expect(

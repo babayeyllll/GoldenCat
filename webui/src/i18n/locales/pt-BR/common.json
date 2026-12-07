@@ -380,7 +380,7 @@
       "completed": "Reinício concluído em {{seconds}}s."
     },
     "documentTitle": {
-      "base": "nanobot",
+      "base": "Nightcat",
       "chat": "{{title}}"
     },
     "meta": {

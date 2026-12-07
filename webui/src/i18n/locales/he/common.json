@@ -380,7 +380,7 @@
       "completed": "ההפעלה מחדש הושלמה תוך {{seconds}} שניות."
     },
     "documentTitle": {
-      "base": "nanobot",
+      "base": "Nightcat",
       "chat": "{{title}}"
     },
     "meta": {

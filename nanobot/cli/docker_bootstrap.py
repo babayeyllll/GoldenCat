@@ -25,6 +25,7 @@ def initialize_config(path: Path) -> None:
         )
         config = Config.for_new_profile({
             "gateway": {"host": "0.0.0.0"},
+            "tools": {"exec": {"enable": False}, "restrictToWorkspace": True},
             "channels": {"websocket": websocket.model_dump(by_alias=True)},
         })
         save_config(config, path)

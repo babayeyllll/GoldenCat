@@ -1420,6 +1420,12 @@ function ThreadShellContent({
     <>
       <h1 className="sr-only">{session ? title : t(temporary || temporaryChatEnabled ? "temporaryChat.title" : "sidebar.newChat")}</h1>
       <ThreadWelcomeMark />
+      {!temporary && !temporaryChatEnabled ? (
+        <div lang="zh-CN" className="relative z-10 mx-auto w-fit max-w-[90%] px-4 py-3 text-center">
+          <p className="text-xl font-semibold tracking-wide text-foreground">夜猫 · 午夜便利店</p>
+          <p className="mt-2 text-sm text-muted-foreground">想冒险就说「开一局」，想聊天也行。</p>
+        </div>
+      ) : null}
       {temporary || temporaryChatEnabled ? (
         <div className="relative max-w-md px-5 text-center text-sm text-muted-foreground">
           <p className="mb-1 font-medium text-foreground">{t("temporaryChat.title")}</p>

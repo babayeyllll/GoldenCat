@@ -380,7 +380,7 @@
       "completed": "重新啟動已完成，耗時 {{seconds}} 秒。"
     },
     "documentTitle": {
-      "base": "nanobot",
+      "base": "夜貓 · 午夜便利店",
       "chat": "{{title}}"
     },
     "meta": {

@@ -1,3 +1,5 @@
+> **夜猫 · 午夜便利店**：基于 nanobot 的自托管娱乐 Agent。安装、配置模型和二次开发请看[中文部署指南](README.zh-CN.md)。
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./images/readme-cover-dark.svg">
   <img alt="nanobot README cover" src="./images/readme-cover-light.svg">
