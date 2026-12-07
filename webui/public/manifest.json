@@ -1,7 +1,7 @@
 {
-  "name": "GoldenCat · 午夜便利店",
+  "name": "GoldenCat · 占卜店",
   "short_name": "GoldenCat",
-  "description": "GoldenCat, a self-hosted entertainment and story companion.",
+  "description": "GoldenCat, a self-hosted fortune-telling games for entertainment.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

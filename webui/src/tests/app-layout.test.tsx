@@ -4121,13 +4121,13 @@ describe("App layout", () => {
       const topBar = getTopBar();
       fireEvent.click(within(topBar).getByTestId("topbar-new-chat-button"));
       await waitFor(() => expect(document.title).toBe("GoldenCat"));
-      const goldenCatStarter = await screen.findByRole("button", { name: "开一局", exact: true });
+      const goldenCatStarter = await screen.findByRole("button", { name: "塔罗三选一", exact: true });
       const composer = screen.getByRole("textbox", { name: "Message input" });
       fireEvent.change(composer, { target: { value: "先记个笔记" } });
       const callsBeforeStarter = requestMutationSpy.mock.calls.length;
       fireEvent.click(goldenCatStarter);
       expect(screen.getByRole("textbox", { name: "Message input" })).toHaveValue(
-        "先记个笔记\n\n开一局。背景是凌晨三点的便利店，店门口有一只话很多的猫。",
+        "先记个笔记\n\n玩塔罗三选一。请摆出 A、B、C 三张盖着的牌，等我选一张再解读。",
       );
       expect(requestMutationSpy).toHaveBeenCalledTimes(callsBeforeStarter);
 

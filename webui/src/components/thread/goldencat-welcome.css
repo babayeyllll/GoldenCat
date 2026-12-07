@@ -33,3 +33,5 @@
 }
 .goldencat-welcome__starters button span { color: var(--goldencat-tone); }
 .goldencat-welcome__starters button:hover { border-color: var(--goldencat-tone); }
+
+.goldencat-welcome__note { color: hsl(var(--muted-foreground)); font-size: .66rem; margin-top: .7rem; }
